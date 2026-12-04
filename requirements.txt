@@ -5,3 +5,4 @@ numpy
 pyarrow
 pyspark==4.1.4
 wordcloud
+kagglehub
