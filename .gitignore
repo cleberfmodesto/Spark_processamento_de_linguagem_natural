@@ -12,5 +12,4 @@ dist/
 build/
 .spark_tmp
 data/
-*.workspace
 *.code-workspace
